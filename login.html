@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng nhập hệ thống</title>
+</head>
+<body>
+
+<script>
+    // Bước 3: Nhập tên người dùng
+    let userName = prompt("Who's there?", "");
+
+    // Bước 4: Kiểm tra tên người dùng
+    if (userName === "Admin") {
+
+        // Bước 5: Nhập mật khẩu
+        let pass = prompt("Password?", "");
+
+        // Bước 6: Kiểm tra mật khẩu
+        if (pass === "TheMaster") {
+            alert("Welcome");
+        } else if (pass === null) {
+            alert("Canceled");
+        } else {
+            alert("Wrong password");
+        }
+
+    } else if (userName === null) {
+        alert("Canceled");
+    } else {
+        alert("I don't know you");
+    }
+</script>
+
+</body>
+</html>
